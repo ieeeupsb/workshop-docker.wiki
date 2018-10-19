@@ -37,15 +37,4 @@ docker run hello-world
 
 God help your cursed soul...
 
-## On the menu
-
-We'll cover the following topics in this workshop
-
-+ What is Docker?
-+ What is a container?
-+ Isn't that just a Virtual Machine? I've been conned!
-+ Docker basics
-+ Docker-compose
-
-
 
